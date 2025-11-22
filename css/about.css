@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+/* PAGE BACKGROUND */
+body {
+    background: #f0f4ff; /* Light pastel blue */
+    min-height: 100vh;
+    color: #1e293b; /* Slate gray for readable text */
+}
+
+/* NAVBAR */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    background: #ffffff;
+    border-bottom: 1px solid #d7deea;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.nav h2 {
+    color: #1d4ed8;
+    font-weight: 700;
+}
+
+.nav-links a {
+    margin-right: 1.5rem;
+    color: #334155;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+    color: #1d4ed8;
+}
+
+.logout-btn {
+    padding: 0.5rem 1rem;
+    background: #ef4444;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #fff;
+}
+
+/* ABOUT PAGE CONTENT */
+.about-container {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 1rem 2rem;
+}
+
+.about-container h1 {
+    text-align: center;
+    color: #1d4ed8;
+    margin-bottom: 1rem;
+}
+
+.desc {
+    text-align: center;
+    font-size: 1.05rem;
+    color: #475569; 
+    margin-bottom: 2rem;
+}
+
+/* INFO BOXES */
+.box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.box {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid #d7deea;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.box h3 {
+    color: #1d4ed8;
+    margin-bottom: 0.5rem;
+}
+
+.box ul {
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+    color: #475569;
+}
+
+.box p {
+    color: #475569;
+    margin-top: 0.6rem;
+}

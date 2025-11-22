@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AlumniBridge | Edit Profile</title>
+  <link rel="stylesheet" href="../css/profile.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <div class="logo">Alumni<span>Bridge</span></div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="search-alumni.html">Search Alumni</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About</a>
+      <button id="logoutBtn" class="btn-outline">Logout</button>
+    </nav>
+  </header>
+
+  <main class="profile-container">
+    <section class="profile-card">
+      <div class="profile-left">
+        <div class="avatar-wrapper">
+          <img id="profileImagePreview" src="../assets/default-avatar.png" alt="Profile" />
+          <label for="profileImageInput" class="btn-secondary small-btn">Change Photo</label>
+          <input type="file" id="profileImageInput" accept="image/*" hidden />
+        </div>
+
+        <div class="user-summary">
+          <h2 id="displayName">Your Name</h2>
+          <p id="displayRole" class="muted">Role</p>
+          <p id="displayCompany" class="muted">Company / Job Title</p>
+        </div>
+
+        <div class="quick-info">
+          <p><span class="label">Email:</span> <span id="displayEmail"></span></p>
+          <p><span class="label">Batch:</span> <span id="displayBatch"></span></p>
+          <p><span class="label">Location:</span> <span id="displayLocation"></span></p>
+        </div>
+      </div>
+
+      <div class="profile-right">
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="detailsTab">Profile Details</button>
+          <button class="tab-btn" data-tab="securityTab">Security</button>
+        </div>
+
+        <!-- Profile Details Form -->
+        <section id="detailsTab" class="tab-content active">
+          <form id="profileForm">
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" required />
+              </div>
+              <div class="form-group">
+                <label for="email" class="muted-label">Email (read-only)</label>
+                <input type="email" id="email" disabled />
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="role" class="muted-label">Role</label>
+                <input type="text" id="role" disabled />
+              </div>
+              <div class="form-group">
+                <label for="batchYear">Batch Year</label>
+                <input type="number" id="batchYear" min="1970" max="2099" />
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="course">Course</label>
+                <input type="text" id="course" />
+              </div>
+              <div class="form-group">
+                <label for="location">Location</label>
+                <input type="text" id="location" />
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="company">Company</label>
+                <input type="text" id="company" />
+              </div>
+              <div class="form-group">
+                <label for="jobTitle">Job Title</label>
+                <input type="text" id="jobTitle" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="skills">Skills (comma separated)</label>
+              <input type="text" id="skills" placeholder="Java, Spring, SQL" />
+            </div>
+
+            <div class="form-group">
+              <label for="linkedinUrl">LinkedIn URL</label>
+              <input type="url" id="linkedinUrl" placeholder="https://linkedin.com/in/..." />
+            </div>
+
+            <div class="form-group">
+              <label for="bio">Bio / About</label>
+              <textarea id="bio" rows="4" placeholder="Tell others about your journey..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="resumeInput">Resume (PDF)</label>
+              <div class="file-row">
+                <input type="file" id="resumeInput" accept="application/pdf" />
+                <span id="resumeFileName" class="muted">No file selected</span>
+              </div>
+              <p class="note">* Currently resume is not uploaded to backend, but field is stored as URL placeholder.</p>
+            </div>
+
+            <div id="profileMessage" class="message"></div>
+
+            <div class="btn-row">
+              <button type="submit" class="btn-primary">Save Changes</button>
+              <button type="button" class="btn-outline" id="cancelBtn">Cancel</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Security Tab -->
+        <section id="securityTab" class="tab-content">
+          <form id="passwordForm">
+            <div class="form-group">
+              <label for="currentPassword">Current Password</label>
+              <input type="password" id="currentPassword" required />
+            </div>
+            <div class="form-group">
+              <label for="newPassword">New Password</label>
+              <input type="password" id="newPassword" required />
+            </div>
+            <div class="form-group">
+              <label for="confirmPassword">Confirm New Password</label>
+              <input type="password" id="confirmPassword" required />
+            </div>
+
+            <div id="passwordMessage" class="message"></div>
+
+            <div class="btn-row">
+              <button type="submit" class="btn-primary">Update Password</button>
+            </div>
+          </form>
+
+          <hr class="divider" />
+
+          <div class="danger-zone">
+            <h3>Danger Zone</h3>
+            <p>Deleting your account is permanent and cannot be undone.</p>
+            <button type="button" id="deleteAccountBtn" class="btn-danger">
+              Delete Account
+            </button>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/profile.js"></script>
+</body>
+</html>

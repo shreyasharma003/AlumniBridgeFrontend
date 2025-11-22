@@ -1,0 +1,132 @@
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    background: #f0f4ff; /* light soft blue */
+    min-height: 100vh;
+    color: #1e293b;
+}
+
+/* NAVBAR */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.2rem 2rem;
+    background: #1d4ed8; /* main blue */
+    color: white;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+
+.nav h2 {
+    font-weight: 700;
+}
+
+.nav-links a {
+    margin-right: 1.5rem;
+    color: #eef2ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+    padding: 0.4rem 1rem;
+    background: #ef4444;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    text-align: center;
+    margin-top: 2.5rem;
+    padding: 0 1rem;
+}
+
+.contact-section h1 {
+    color: #1d4ed8;
+    font-size: 2rem;
+}
+
+.sub-text {
+    opacity: 0.8;
+    margin-top: 0.6rem;
+    margin-bottom: 2rem;
+    color: #475569;
+}
+
+/* CONTACT CARD */
+.contact-card {
+    width: 50%;
+    min-width: 300px;
+    margin: auto;
+    background: #ffffff;
+    border: 1px solid #d7deea;
+    padding: 2rem;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+/* LABEL */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 1rem;
+    color: #334155;
+    font-weight: 500;
+}
+
+/* INPUT FIELDS */
+input,
+textarea {
+    width: 100%;
+    margin-top: 0.4rem;
+    padding: 0.85rem;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #1e293b;
+    font-size: 0.95rem;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.25);
+}
+
+/* SEND BUTTON */
+.send-btn {
+    margin-top: 1.6rem;
+    width: 100%;
+    padding: 0.85rem;
+    border: none;
+    background: #1d4ed8;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+    box-shadow: 0 4px 15px rgba(29, 78, 216, 0.25);
+}
+
+.send-btn:hover {
+    background: #153eaa;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alumni Details | AlumniBridge</title>
+    <link rel="stylesheet" href="../css/alumni-details.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <h2 class="logo">AlumniBridge</h2>
+        <div class="links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="search.html">Search Alumni</a>
+            <a href="profile.html">Profile</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <img id="alumniPhoto" class="profile-img" src="../assets/default-user.jpg" alt="Profile Image">
+
+            <h2 id="alumniName">Alumni Name</h2>
+            <p id="alumniBatch" class="batch">Batch: 2020</p>
+            <p id="alumniCourse" class="course">Course: CSE</p>
+
+            <hr>
+
+            <div class="info-section">
+                <p><strong>Email:</strong> <span id="alumniEmail">example@gmail.com</span></p>
+                <p><strong>Company:</strong> <span id="alumniCompany">Microsoft</span></p>
+                <p><strong>Skills:</strong> <span id="alumniSkills">Java, Spring, React</span></p>
+                <p><strong>LinkedIn:</strong> <a id="alumniLinkedIn" href="#" target="_blank">View Profile</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/alumni-details.js"></script>
+</body>
+</html>

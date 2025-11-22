@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AlumniBridge | Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../css/dashboard.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Top Navigation -->
+    <header class="topbar">
+      <div class="logo">AlumniBridge</div>
+
+      <nav class="nav-links">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="search-alumni.html">Search Alumni</a>
+        <a href="events.html">Events</a>
+        <a href="profile.html">Profile</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button id="logoutBtn" class="btn-logout">Logout</button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="content">
+      <!-- Welcome / User Card -->
+      <section class="welcome-card glass">
+        <div class="welcome-main">
+          <p class="greet">Welcome back,</p>
+          <h1 id="userName">Alumni</h1>
+          <p class="subtitle">
+            Here’s a quick overview of your AlumniBridge network.
+          </p>
+        </div>
+
+        <div class="user-meta">
+          <div class="meta-item">
+            <span class="meta-label">Email</span>
+            <p id="userEmail" class="meta-value">—</p>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Role</span>
+            <p id="userRole" class="meta-value badge">—</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Grid Layout -->
+      <section class="grid">
+        <!-- Stats Cards -->
+        <div class="card glass stats-card">
+          <div class="card-header">
+            <h2>Network Stats</h2>
+            <span id="statsStatus" class="status-badge">Live</span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat">
+              <p class="stat-label">Total Users</p>
+              <p id="totalUsersValue" class="stat-value">--</p>
+            </div>
+            <div class="stat">
+              <p class="stat-label">Alumni</p>
+              <p id="totalAlumniValue" class="stat-value">--</p>
+            </div>
+            <div class="stat">
+              <p class="stat-label">Students</p>
+              <p id="totalStudentsValue" class="stat-value">--</p>
+            </div>
+          </div>
+          <p class="card-footnote">
+            Stats are calculated from live user data in your Spring Boot backend.
+          </p>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="card glass quick-actions">
+          <div class="card-header">
+            <h2>Quick Actions</h2>
+          </div>
+          <div class="actions-grid">
+            <a href="search-alumni.html" class="action-btn primary">
+              🔍 Search Alumni
+            </a>
+            <a href="events.html" class="action-btn">
+              📅 View Events
+            </a>
+            <a href="profile.html" class="action-btn">
+              👤 Edit Profile
+            </a>
+            <a href="about.html" class="action-btn">
+              📘 About Platform
+            </a>
+          </div>
+        </div>
+
+        <!-- Recent Activity (dummy for now) -->
+        <div class="card glass activity-card">
+          <div class="card-header">
+            <h2>Recent Activity</h2>
+          </div>
+          <ul class="activity-list">
+            <li>
+              <span class="dot alumni"></span>
+              <div>
+                <p class="activity-title">3 new alumni joined the platform</p>
+                <p class="activity-meta">5 min ago · Batch 2020, 2021</p>
+              </div>
+            </li>
+            <li>
+              <span class="dot event"></span>
+              <div>
+                <p class="activity-title">“Tech Careers in 2025” webinar announced</p>
+                <p class="activity-meta">1 hr ago · Hosted by CSE Alumni</p>
+              </div>
+            </li>
+            <li>
+              <span class="dot connection"></span>
+              <div>
+                <p class="activity-title">12 new student–alumni connections created</p>
+                <p class="activity-meta">Today · Career guidance & referrals</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Next Steps / Help -->
+        <div class="card glass tips-card">
+          <div class="card-header">
+            <h2>Next Steps</h2>
+          </div>
+          <ul class="tips-list">
+            <li>Complete your <a href="profile.html">profile details</a> so alumni can reach you.</li>
+            <li>Use <a href="search-alumni.html">Search Alumni</a> to find mentors by batch, domain, or company.</li>
+            <li>Check <a href="events.html">Events</a> for upcoming alumni talks and campus drives.</li>
+            <li>Keep your login credentials safe — passwords are stored securely with BCrypt in the backend.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- JS files -->
+  <script src="../js/dashboard.js" defer></script>
+  <script src="../js/logout.js" defer></script>
+</body>
+</html>

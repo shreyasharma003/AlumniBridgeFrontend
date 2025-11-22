@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Search Alumni | AlumniBridge</title>
+  <link rel="stylesheet" href="../css/search-alumni.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <span class="logo">AlumniBridge</span>
+    </div>
+    <nav class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="search-alumni.html" class="active">Search Alumni</a>
+      <a href="events.html">Events</a>
+      <a href="about.html">About</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+    <div class="nav-right">
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="search-panel">
+      <h1>Search Alumni Network</h1>
+      <p class="subtitle">
+        Find alumni and students by name, email, or role to connect and collaborate.
+      </p>
+
+      <div class="filters">
+        <div class="field">
+          <label for="searchInput">Search</label>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by name or email..."
+          />
+        </div>
+
+        <div class="field">
+          <label for="roleFilter">Role</label>
+          <select id="roleFilter">
+            <option value="">All</option>
+            <option value="student">Student</option>
+            <option value="alumni">Alumni</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="sortBy">Sort By</label>
+          <select id="sortBy">
+            <option value="name-asc">Name (A–Z)</option>
+            <option value="name-desc">Name (Z–A)</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="results-section">
+      <div id="statusMessage" class="status-message">
+        Loading alumni from server...
+      </div>
+
+      <div id="alumniGrid" class="alumni-grid">
+        <!-- Cards will be injected here -->
+      </div>
+    </section>
+  </main>
+
+  <div id="alumniModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" id="modalCloseBtn">&times;</button>
+      <h2 id="modalName"></h2>
+      <p class="modal-email" id="modalEmail"></p>
+      <span class="role-chip" id="modalRole"></span>
+
+      <p class="modal-desc">
+        This is a quick view of the selected alumnus. For more detailed
+        information, open the full profile page.
+      </p>
+
+      <div class="modal-actions">
+        <button id="viewProfileBtn" class="primary-btn">
+          View Full Profile
+        </button>
+        <button id="closeModalBtn" class="secondary-btn">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/logout.js" defer></script>
+  <script src="../js/search-alumni.js" defer></script>
+</body>
+</html>
